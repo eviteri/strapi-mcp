@@ -3,8 +3,12 @@
   "version": "1.0.0",
   "description": "MCP server exposing Strapi v4 and v5 as LLM tools",
   "main": "dist/index.js",
+  "engines": {
+    "node": "20.x"
+  },
   "scripts": {
     "build": "tsc",
+    "heroku-postbuild": "tsc",
     "dev": "tsx watch src/index.ts",
     "start": "node dist/index.js",
     "typecheck": "tsc --noEmit",
